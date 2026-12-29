@@ -2,6 +2,8 @@
 
 Instructor-maintained, editable visual modeling resources for graduate business, AI Implementation, and undergraduate advertising instruction. The collections are designed to support learning and coursework, not to replace course-specific assignment requirements.
 
+**[Supplemental teaching references and standards](REFERENCES.md)** — ASD-STE100, ICD-203, AI governance, business modeling, quality control, and other authoritative resources.
+
 ## Student diagramming workspaces
 
 **[Open all six teaching libraries in draw.io](https://app.diagrams.net/?splash=0&libs=general;basic;arrows2;flowchart;bpmn2;dfd;c4;uml25;er;lean_mapping;infographic&clibs=Uhttps%3A%2F%2Fraw.githubusercontent.com%2FBeetle59%2FGraduateTeachingMaterials%2Fmain%2Fdrawio%2Flibraries%2FC-NU_Project_Management.xml;Uhttps%3A%2F%2Fraw.githubusercontent.com%2FBeetle59%2FGraduateTeachingMaterials%2Fmain%2Fdrawio%2Flibraries%2FC-NU_Operations_Management.xml;Uhttps%3A%2F%2Fraw.githubusercontent.com%2FBeetle59%2FGraduateTeachingMaterials%2Fmain%2Fdrawio%2Flibraries%2FC-NU_Marketing_and_Strategy.xml;Uhttps%3A%2F%2Fraw.githubusercontent.com%2FBeetle59%2FGraduateTeachingMaterials%2Fmain%2Fdrawio%2Flibraries%2FC-NU_Advertising.xml;Uhttps%3A%2F%2Fraw.githubusercontent.com%2FBeetle59%2FGraduateTeachingMaterials%2Fmain%2Fdrawio%2Flibraries%2FC-NU_Critical_and_Systems_Thinking.xml;Uhttps%3A%2F%2Fraw.githubusercontent.com%2FBeetle59%2FGraduateTeachingMaterials%2Fmain%2Fdrawio%2Flibraries%2FC-NU_AI_Systems_and_Architecture.xml)**
