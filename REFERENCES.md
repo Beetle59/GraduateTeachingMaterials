@@ -14,7 +14,22 @@ Last reviewed: December 28, 2026.
 
 **Classroom distinction:** ASD-STE100 is a controlled language standard for technical documentation; it is not a universal standard for all business or advertising writing. ICD-203 governs intelligence analysis in its original setting; we use it as a teaching reference, not as a claim that the class is subject to the directive. AI-generated text is not automatically compliant with either document. Use the official source and informed human review.
 
-## 2. AI governance and systems modeling
+## 2. Critical thinking and evidence-based reasoning
+
+| Reference | Classroom application | Access |
+|---|---|---|
+| [Facione (1990), Critical Thinking: A Statement of Expert Consensus for Purposes of Educational Assessment and Instruction](https://eric.ed.gov/?id=ED315423) | The APA-sponsored Delphi study supplies a research-based foundation for learning objectives addressing interpretation, analysis, evaluation, inference, explanation, and self-regulation. | Free ERIC record and report. |
+| [Paul & Elder, The Elements of Reasoning and the Intellectual Standards](https://www.criticalthinking.org/pages/steps-of-critical-thinking/480) | Examine a question, evidence, assumptions, reasoning, perspective, and consequences; evaluate the quality of the resulting argument. | Free overview from the Foundation for Critical Thinking. |
+| [AAC&U Critical Thinking VALUE Rubric](https://assess.ucr.edu/sites/default/files/2021-11/aacu-value-rubrics-core-competencies.pdf) | Adapt criteria for evaluating issue definition, evidence, assumptions, positions and conclusions to course-specific assessment. Originally designed for institutional assessment at the undergraduate level, not direct graduate grading. | Publicly accessible university-hosted rubric. |
+| [ACRL, Framework for Information Literacy for Higher Education (2026 revision)](https://www.ala.org/acrl/standards/ilframework) | Assess authority, information creation and quality, research questions, and source verification, including AI-assisted research. | Free framework. |
+| [CIA, A Tradecraft Primer: Structured Analytic Techniques for Improving Intelligence Analysis (2009)](https://www.cia.gov/resources/csi/books-monographs/a-tradecraft-primer) | Practice assumptions checks, challenging prevailing explanations, evaluating alternatives, and documenting uncertainty in business cases. Use alongside ICD-203. | Free official PDF. |
+| [Heuer (1999), Psychology of Intelligence Analysis](https://www.cia.gov/resources/csi/books-monographs/psychology-of-intelligence-analysis-2/) | Learn how incomplete information, mental models, and cognitive biases affect judgment. | Free official PDF. |
+| [Purdue OWL, Toulmin Argument](https://owl.purdue.edu/owl/general_writing/academic_writing/historical_perspectives_on_argumentation/toulmin_argument.html) | Build and critique arguments by identifying a claim, the supporting grounds, and the reasoning linking them; address limitations and counterarguments. | Free teaching resource. |
+| [Abrami et al. (2015), Strategies for Teaching Students to Think Critically: A Meta-Analysis](https://doi.org/10.3102/0034654314551063) | Faculty reference for evidence-based critical-thinking teaching strategies, including authentic problems and dialogue. | Article information via DOI; [ERIC abstract](https://eric.ed.gov/?id=EJ1061695). |
+
+**Recommended core for graduate business and AI Implementation:** use Facione to define the capabilities students should develop; Paul–Elder to examine reasoning; ICD-203 and the Tradecraft Primer to apply structured analysis to cases; ACRL to verify information sources; and an adapted AAC&U rubric to assess student performance. These are complementary resources, not a single accreditation or compliance standard.
+
+## 3. AI governance and systems modeling
 
 | Reference | Classroom application | Access |
 |---|---|---|
@@ -25,7 +40,7 @@ Last reviewed: December 28, 2026.
 | [Simon Brown: The C4 model](https://c4model.com/) | Explain software architecture with context, container, component and supporting diagrams. | Free web resource. |
 | [draw.io: Shape documentation](https://www.drawio.com/docs/manual/shapes/) | Operate the editor, use built-in shape families, and build editable diagrams. | Free. |
 
-## 3. Project management and operations
+## 4. Project management and operations
 
 | Reference | Classroom application | Access |
 |---|---|---|
@@ -34,7 +49,7 @@ Last reviewed: December 28, 2026.
 | [ASQ: Seven basic quality tools](https://asq.org/quality-resources/seven-basic-quality-tools) | Study quality-control tools and choose a suitable method for the question and data. | Free overview. |
 | [NIST/SEMATECH Engineering Statistics Handbook: Process control](https://www.itl.nist.gov/div898/handbook/pmc/section1/pmc13.htm) | Connect process monitoring to corrective intervention and statistical reasoning. | Free. |
 
-## 4. Marketing, advertising and organizational design
+## 5. Marketing, advertising and organizational design
 
 | Reference | Classroom application | Access |
 |---|---|---|
