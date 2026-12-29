@@ -57,6 +57,18 @@ Last reviewed: December 28, 2026.
 | [Federal Trade Commission: Advertising and marketing](https://www.ftc.gov/business-guidance/advertising-marketing) | Examine claim substantiation, endorsements, reviews, influencer marketing, and advertising responsibility in the United States. | Free official guidance. |
 | [OpenStax: Organizational Behavior](https://openstax.org/books/organizational-behavior/pages/preface) | Organizational design, communication, teams, leadership, and change. | Free online textbook. |
 
+## 6. Supplemental reading list
+
+A living, instructor-maintained reading list across the undergraduate and graduate programs. Readings are supplemental unless a course syllabus specifically assigns them. Add new books, articles, essays, or other readings as they are identified, with publication details, suggested course or program use, and a short explanation of their relevance.
+
+| Author and title | Publication | Suggested course or program | Why read it? | Access / companion material |
+|---|---|---|---|---|
+| C. S. Lewis — *The Abolition of Man* | Originally published 1943; HarperCollins, 2001 edition. ISBN 9780060652944. | Humans in the Age of AI; Critical & Systems Thinking; Leadership; AI ethics. | Examines moral formation, objective values, and the consequences of using knowledge and power to reshape humanity. Consider the implications for education and human agency in the age of AI. | [Book details](https://books.google.com/books?id=0XadG8S6iIkC); [free C. S. Lewis Institute study guide](https://www.cslewisinstitute.org/the-abolition-of-man-study-guide/). |
+
+**APA reference:** Lewis, C. S. (2001). *The abolition of man*. HarperCollins. (Original work published 1943)
+
+**Suggested discussion:** When technological capability advances faster than moral judgment, what principles should guide educators, leaders, and AI practitioners?
+
 ## Student application checklist
 
 - Identify the relevant standard or method and record its source and edition.
