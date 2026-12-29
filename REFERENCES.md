@@ -64,6 +64,7 @@ A living, instructor-maintained reading list across the undergraduate and gradua
 | Author and title | Publication | Suggested course or program | Why read it? | Access / companion material |
 |---|---|---|---|---|
 | C. S. Lewis — *The Abolition of Man* | Originally published 1943; HarperCollins, 2001 edition. ISBN 9780060652944. | Humans in the Age of AI; Critical & Systems Thinking; Leadership; AI ethics. | Examines moral formation, objective values, and the consequences of using knowledge and power to reshape humanity. Consider the implications for education and human agency in the age of AI. | [Book details](https://books.google.com/books?id=0XadG8S6iIkC); [free C. S. Lewis Institute study guide](https://www.cslewisinstitute.org/the-abolition-of-man-study-guide/). |
+| OpenStax — *Introductory Business Statistics, 2e* | OpenStax, Rice University, second edition (2023). | BAD-560 Quantitative Methods for Managers; MBA; AI Implementation. | Builds foundations in descriptive statistics, probability, confidence intervals, hypothesis testing, experimental design and linear regression. Complements case-based learning; does not replace specialized readings on classification, algorithmic fairness or simulation. | [Free online textbook, PDF, and companion resources](https://openstax.org/details/books/introductory-business-statistics-2e); instructor-only materials require verified educator access. |
 
 **APA reference:** Lewis, C. S. (2001). *The abolition of man*. HarperCollins. (Original work published 1943)
 
